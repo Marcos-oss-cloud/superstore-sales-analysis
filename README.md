@@ -113,14 +113,11 @@ Conclusion
 
 # 💡 Key Business Insights
 
-- Technology generated the highest sales and profit among product categories.
-- Copiers were the most profitable sub-category.
-- Discounts above approximately 30% were associated with lower profitability.
-- Consumer was the company's most valuable customer segment.
-- The West region achieved the strongest business performance.
-- Sales and profits generally increased between 2014 and 2017.
-- High sales do not necessarily result in high profit.
-- The Canon imageCLASS 2200 Advanced Copier was the best-performing product.
+- **Overall Performance:** Total revenue reached **$2.30M** ($2,297,201) with **$286.4K** ($286,397) in net profit (**12.5%** overall profit margin).
+- **Category Imbalance:** **Technology** ($145.5K profit) and **Office Supplies** ($122.5K) generate **~94% of total profit**, whereas **Furniture** ($742.0K sales) yields only **$18.5K** in profit (**2.5% margin**).
+- **Discount Threshold (>20%):** Orders with **no discount** average a **29.5% margin** and **1–20% discounts** remain profitable at **11.9%**, while every tier **above 20% loses money** (**-10.0%** at 21–30%, **-24.8%** at 31–50%, and **-119.2%** above 50%).
+- **Top & Bottom Sub-Categories:** **Copiers** (+$55.6K), **Phones** (+$44.5K), and **Accessories** (+$41.9K) lead profitability, while **Tables** (-$17.7K), **Bookcases** (-$3.5K), and **Supplies** (-$1.2K) are the only loss-making lines.
+- **Regional Gap:** **West** leads with **$108.4K** in profit (14.9% margin), while **Central** lags behind with **$39.7K** (7.9% margin).
 
 ---
 
