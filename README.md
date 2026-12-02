@@ -161,7 +161,7 @@ superstore-sales-analysis/
 Clone this repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/superstore-sales-analysis.git
+git clone https://github.com/Marcos-oss-cloud/superstore-sales-analysis.git
 ```
 
 Install the required libraries
