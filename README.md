@@ -155,30 +155,48 @@ superstore-sales-analysis/
 
 # ▶️ How to Run
 
-Clone this repository
+## ▶️ Como Executar Localmente (Passo a Passo)
 
+> **Pré-requisitos:** Ter o [Python](https://www.python.org/downloads/) (marque *"Add python.exe to PATH"* na instalação) e o [Git](https://git-scm.com/downloads) instalados no computador.
+
+1. **Abra o terminal na pasta desejada:**
+   * No Windows, abra o Explorador de Arquivos, entre na pasta onde deseja salvar o projeto (ex: `Documentos`), clique na barra de endereço lá em cima, digite `cmd` e pressione **Enter**.
+
+2. **Baixe o projeto (clone) e entre na pasta dele:**
+   *(Execute um comando por vez, apertando **Enter** após cada linha)*
+   ```bash
+   git clone https://github.com/Marcos-oss-cloud/superstore-sales-analysis.git
+   ```
+   ```bash
+   cd superstore-sales-analysis
+   ```
+
+3. **Crie um ambiente virtual isolado (`venv`):**
+   ```bash
+   python -m venv venv
+   ```
+
+4. **Ative o ambiente virtual:**
+   * **No Windows (Prompt de Comando / CMD):**
 ```bash
-git clone https://github.com/Marcos-oss-cloud/superstore-sales-analysis.git
+venv\Scripts\activate
 ```
-Clone this repository
-
+   * **No Linux / macOS:**
 ```bash
-git clone https://github.com/Marcos-oss-cloud/superstore-sales-analysis.git
-cd superstore-sales-analysis
+source venv/bin/activate
 ```
-Install the required libraries
+   *(Você saberá que funcionou quando aparecer `(venv)` no início da linha do terminal.)*
 
-```bash
-pip install -r requirements.txt
-```
+5. **Instale as bibliotecas necessárias:**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Open the notebook
-
-```bash
-jupyter notebook
-```
-
----
+6. **Inicie o Jupyter Notebook:**
+   ```bash
+   jupyter notebook
+   ```
+   * Uma aba abrirá automaticamente no seu navegador. Clique na pasta `notebook/` e abra o arquivo `.ipynb` para visualizar ou executar o código.
 
 # 🚀 Future Improvements
 
